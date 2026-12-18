@@ -25,8 +25,18 @@ jobs:
       - name: Install R packages
         run: |
           Rscript -e 'install.packages(
-            c("tidyverse", "knitr", "kableExtra"),
-            repos = "https://cloud.r-project.org"
+            c(
+              "rmarkdown",
+              "knitr",
+              "dplyr",
+              "ggplot2",
+              "sf",
+              "httr2",
+              "maps",
+              "kableExtra"
+            ),
+            repos = "https://cloud.r-project.org",
+            dependencies = TRUE
           )'
 
       - name: Render and publish
