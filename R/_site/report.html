@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Pandu Rupanagudi">
+<meta name="dcterms.date" content="2026-10-12">
+
+<title>Association Between Urban Land Use and Pyrethroid Toxicity in California Waterways – Waterways Toxicity</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5b4ad623e5705c0698d39aec6f10cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction"><span class="header-section-number">1</span> Introduction</a></li>
+  <li><a href="#sec-data" id="toc-sec-data" class="nav-link" data-scroll-target="#sec-data"><span class="header-section-number">2</span> Data</a>
+  <ul class="collapse">
+  <li><a href="#dataset-background" id="toc-dataset-background" class="nav-link" data-scroll-target="#dataset-background"><span class="header-section-number">2.1</span> Dataset background</a></li>
+  <li><a href="#definitions-of-key-terms" id="toc-definitions-of-key-terms" class="nav-link" data-scroll-target="#definitions-of-key-terms"><span class="header-section-number">2.2</span> Definitions of key terms</a></li>
+  <li><a href="#variables-summary" id="toc-variables-summary" class="nav-link" data-scroll-target="#variables-summary"><span class="header-section-number">2.3</span> Variables summary</a></li>
+  <li><a href="#key-variables" id="toc-key-variables" class="nav-link" data-scroll-target="#key-variables"><span class="header-section-number">2.4</span> Key Variables</a>
+  <ul class="collapse">
+  <li><a href="#percent-urban-land-use" id="toc-percent-urban-land-use" class="nav-link" data-scroll-target="#percent-urban-land-use"><span class="header-section-number">2.4.1</span> Percent Urban Land Use</a></li>
+  <li><a href="#sum-pyrethroid-toxic-units" id="toc-sum-pyrethroid-toxic-units" class="nav-link" data-scroll-target="#sum-pyrethroid-toxic-units"><span class="header-section-number">2.4.2</span> Sum Pyrethroid Toxic Units</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#sec-method" id="toc-sec-method" class="nav-link" data-scroll-target="#sec-method"><span class="header-section-number">3</span> Method</a>
+  <ul class="collapse">
+  <li><a href="#linear-model-assumptions" id="toc-linear-model-assumptions" class="nav-link" data-scroll-target="#linear-model-assumptions"><span class="header-section-number">3.1</span> Linear model assumptions</a></li>
+  <li><a href="#sec-test-assump" id="toc-sec-test-assump" class="nav-link" data-scroll-target="#sec-test-assump"><span class="header-section-number">3.2</span> Testing the assumptions</a></li>
+  </ul></li>
+  <li><a href="#sec-results" id="toc-sec-results" class="nav-link" data-scroll-target="#sec-results"><span class="header-section-number">4</span> Results</a>
+  <ul class="collapse">
+  <li><a href="#sec-outlier" id="toc-sec-outlier" class="nav-link" data-scroll-target="#sec-outlier"><span class="header-section-number">4.1</span> Bouquet Canyon Creek Outlier</a></li>
+  <li><a href="#sec-hyp-test" id="toc-sec-hyp-test" class="nav-link" data-scroll-target="#sec-hyp-test"><span class="header-section-number">4.2</span> Hypothesis Test</a></li>
+  </ul></li>
+  <li><a href="#sec-discussion" id="toc-sec-discussion" class="nav-link" data-scroll-target="#sec-discussion"><span class="header-section-number">5</span> Discussion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">6</span> References</a></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="report.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Association Between Urban Land Use and Pyrethroid Toxicity in California Waterways</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Pandu Rupanagudi </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">October 12, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+<div>
+  <div class="abstract">
+    <div class="block-title">Abstract</div>
+    This study examines whether the percentage of urban land surrounding California SPoT monitoring stations is associated with pyrethroid toxicity. Using data from 100 stations sampled in 2013, I fit a simple linear regression model with PercentUrbanLandUse as the explanatory variable and SumPyrethroid_ToxicUnits as the response variable. A 95% confidence interval for the slope included zero, providing no evidence of a linear association. Moreover, targeted waterway monitoring, unequal variance, and an unusually large Bouquet Canyon Creek observation limit the strength and generalizability of these findings.
+  </div>
+</div>
+
+
+</header>
+
+
+<section id="introduction" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Introduction</h1>
+<p>Pyrethroids are synthetic insecticides widely used in agriculture and commercial pest-control products, including bug sprays, pet shampoos, and flea and tick treatments. They mimic pyrethrins, natural insecticidal compounds found in chrysanthemum flowers <span class="citation" data-cites="HolynskaIwan2020">(<a href="#ref-HolynskaIwan2020" role="doc-biblioref">Hołyńska-Iwan and Szewczyk-Golec 2020</a>)</span>. Although primarily intended for pest control, pyrethroids can also harm non-target organisms, including bees, fish, and aquatic macroinvertebrates <span class="citation" data-cites="RANATUNGA2023100388">(<a href="#ref-RANATUNGA2023100388" role="doc-biblioref">Ranatunga, Kellar, and Pettigrove 2023</a>)</span>. Since they are used in urban areas, pollutants from developed land may be transported into nearby waterways. Moreover, California’s Stream Pollution Trends Monitoring Program (SPoT) found associations between pyrethroid concentrations, toxicity, and urban land use in California watersheds <span class="citation" data-cites="phillips2020spot">(<a href="#ref-phillips2020spot" role="doc-biblioref">Phillips et al. 2020</a>)</span>. After learning this information, I ask the research question: is there an association between how toxic a waterway is in terms of pyrethroids and how much of the surrounding land is urban?</p>
+<p>Although previous SPoT research has examined relationships among land use, pyrethroid concentrations, and toxicity, this study focuses specifically on whether the percentage of urban land surrounding individual monitoring stations is associated with the measured sum of pyrethroid toxic units in the 2013 sample <span class="citation" data-cites="phillips2020spot">(<a href="#ref-phillips2020spot" role="doc-biblioref">Phillips et al. 2020</a>)</span>. Using data from 100 California SPoT monitoring stations sampled in 2013, I fit a simple linear regression model with <code>PercentUrbanLandUse</code> as the explanatory variable and <code>SumPyrethroid_ToxicUnits</code> as the response variable <span class="citation" data-cites="waterboard2019pyrethroid">(<a href="#ref-waterboard2019pyrethroid" role="doc-biblioref">California State Water Resources Control Board 2019</a>)</span>. Since the data are observational, the analysis evaluates association rather than causation.</p>
+<p>Further, I also conduct a two-sided hypothesis test to determine whether there is a linear association between the <code>PercentUrbanLandUse</code> and <code>SumPyrethroid_ToxicUnits</code> variables. The hypothesis test reveals that there is no evidence for a linear association for between the two variables. This is further explained in <a href="#sec-hyp-test" class="quarto-xref">Section&nbsp;4.2</a>.</p>
+<p>The structure of this paper is as follows:</p>
+<ul>
+<li><a href="#sec-data" class="quarto-xref">Section&nbsp;2</a> explains the dataset used and its relevant details<br>
+</li>
+<li><a href="#sec-method" class="quarto-xref">Section&nbsp;3</a> details the statistical methods used<br>
+</li>
+<li><a href="#sec-results" class="quarto-xref">Section&nbsp;4</a> describes the fitted model and its implication<br>
+</li>
+<li><a href="#sec-discussion" class="quarto-xref">Section&nbsp;5</a> discusses the key findings and its implications in regards to the research question</li>
+</ul>
+<p>The code for this project is available on GitHub<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>.</p>
+</section>
+<section id="sec-data" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Data</h1>
+<section id="dataset-background" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="dataset-background"><span class="header-section-number">2.1</span> Dataset background</h2>
+<p>I will be using the Sum Pyrethroid Toxic Units dataset provided by the <span class="citation" data-cites="waterboard2019pyrethroid">California State Water Resources Control Board (<a href="#ref-waterboard2019pyrethroid" role="doc-biblioref">2019</a>)</span>. In this paper, the data will be referred to as the pyrethroid dataset for brevity. The pyrethroid dataset was compiled for California’s 2019 water quality status report by the <a href="https://www.waterboards.ca.gov/water_issues/programs/swamp/spot/">Stream Pollution Trends (SPoT) Monitoring Program</a>. The SPoT program was initiated to monitor and manage the contamination of streams statewide in California.</p>
+</section>
+<section id="definitions-of-key-terms" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="definitions-of-key-terms"><span class="header-section-number">2.2</span> Definitions of key terms</h2>
+<p>The key terms to understanding this paper and its context are described below:</p>
+<ul>
+<li><strong>Waterway</strong>: a navigable body of water such as a river, stream, or canal that may be used to follow along using a boat or other means of water transportation.</li>
+<li><strong>Watershed</strong>: an area of land where all the precipitation collects into downhill river, stream or other waterway.</li>
+<li><strong>Pyrethroids</strong>: man-made insecticides commonly used in farming and commercial pest-control products.</li>
+</ul>
+</section>
+<section id="variables-summary" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="variables-summary"><span class="header-section-number">2.3</span> Variables summary</h2>
+<p>The dataset contains 807 observations and these 6 relevant columns:</p>
+<p><code>StationCode</code>: a unique code that identifies a monitoring watershed station in California.</p>
+<p><code>PercentUrbanLandUse</code>: the percentage of the surrounding land classified as urban in a 5-km radius of a SPoT monitoring watershed station.</p>
+<p><code>SumPyrethroid_ToxicUnits</code>: the potential for a pyrethroid pesticide to cause toxicity. The values can range from 0 to any positive real number.</p>
+<p><code>Year</code>: the year a sample of sediment was collected and tested for pyrethroid toxicity from a SPoT monitoring watershed.</p>
+<p><code>SampleDate</code>: the date a sample of sediment was collected and tested for pyrethroid toxicity from a SPoT monitoring watershed.</p>
+<p><code>LandUse</code>: the category that the surrounding land of a SPoT monitoring watershed is classified as (values can be “Urban”, “Agriculture”, “Open”, “Ag/Urban”).</p>
+<p>Each row in this dataset represents a sample of sediment taken from the watershed station and tested for the potential for a pyrethroid pesticide to cause toxicity, which is the <code>SumPyrethroid_ToxicUnits</code> variable. Moreover, the dataset has samples from 2008 to 2017. In order to eliminate this time dependence of samples in this dataset, I will only be using samples for the year 2013 to fit a linear regression model and answer the research question. This brings the dataset to a subset of 100 rows with all 100 unique SPoT monitoring stations that exist in California. I should also note the 2013 subset contains no missing values in either variable used in the regression.</p>
+<p>The <a href="#fig-station-loc" class="quarto-xref">Figure&nbsp;1</a> below shows locations of the watersheds in the dataset.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-station-loc" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-station-loc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="report_files/figure-html/fig-station-loc-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="384">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-station-loc-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: California Watershed SPoT Monitoring station locations
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="key-variables" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="key-variables"><span class="header-section-number">2.4</span> Key Variables</h2>
+<p>The key variables that are used to answer the research question are <code>PercentUrbanLandUse</code> and <code>SumPyrethroid_ToxicUnits</code>.</p>
+<section id="percent-urban-land-use" class="level3" data-number="2.4.1">
+<h3 data-number="2.4.1" class="anchored" data-anchor-id="percent-urban-land-use"><span class="header-section-number">2.4.1</span> Percent Urban Land Use</h3>
+<p><code>PercentUrbanLandUse</code> represents the percentage of land classified as urban within the 5-km drainage area surrounding each SPoT monitoring station. Researchers mapped these drainage areas using elevation data and extracted land-cover information from the National Land Cover Database (NLCD). Urban land cover included developed open space and low, medium, and high-intensity developed areas (NLCD categories 21–24) <span class="citation" data-cites="phillips2020spot">(<a href="#ref-phillips2020spot" role="doc-biblioref">Phillips et al. 2020</a>)</span>.</p>
+<p>The different categories of urban development are described below <span class="citation" data-cites="mrlc_nlcd_legend">(<a href="#ref-mrlc_nlcd_legend" role="doc-biblioref">Multi-Resolution Land Characteristics Consortium 2026</a>)</span>:</p>
+<ul>
+<li>Developed, Low Intensity (Class 22): areas with 20% to 49% impervious surfaces that are a mix of constructed structures and vegetation</li>
+<li>Developed, Medium Intensity (Class 23): areas with 50% to 79% impervious surfaces that are a mix of housing and other structures.</li>
+<li>Developed, High Intensity (Class 24): 80% to 100% impervious surfaces that are mostly urban centers, heavy commercial or industrial.</li>
+</ul>
+</section>
+<section id="sum-pyrethroid-toxic-units" class="level3" data-number="2.4.2">
+<h3 data-number="2.4.2" class="anchored" data-anchor-id="sum-pyrethroid-toxic-units"><span class="header-section-number">2.4.2</span> Sum Pyrethroid Toxic Units</h3>
+<p>In the dataset chosen for this paper, <code>SumPyrethroid_ToxicUnits</code> represents the potential for a pyrethroid pesticide to cause toxicity, according to <span class="citation" data-cites="phillips2020spot">Phillips et al. (<a href="#ref-phillips2020spot" role="doc-biblioref">2020</a>)</span>. In order to record these values at the various waterways in California, SPoT surveys are conducted every year between late spring to fall, where sediment is collected from recent stream bed deposits after a high flow season and tested for contaminants like pyrethroid pesticides. The SPoT 10 year report states that the contamination results should not be interpreted “as a characterization of the entire stream in which study sites were located” <span class="citation" data-cites="phillips2020spot">(<a href="#ref-phillips2020spot" role="doc-biblioref">Phillips et al. 2020</a>)</span>. Interestingly, pyrethroids are hydrophobic so they do not dissolve in water <span class="citation" data-cites="laskowski2002physical">(<a href="#ref-laskowski2002physical" role="doc-biblioref">Laskowski 2002</a>)</span>. They instead drop down to the bottom of the stream and collect as sediment, which is why the <code>SumPyrethroid_ToxicUnits</code> readings from the dataset cannot be used to characterize an entire stream’s pyrethroid toxicity. The report rather suggests that the readings should be understood as relative indicators of annual pollutant mobilization and transport within the watersheds. In simple terms, the <code>SumPyrethroid_ToxicUnits</code> values are only an indicator of how much pollution is moved through the waterway. In the dataset, 40 values out of 100 for <code>SumPyrethroid_ToxicUnits</code> are 0. This is most likely due to the fact these pyrethroid readings correspond to watershed locations at areas that are classified as Open or Agricultural for the their <code>LandUse</code>.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-scatter" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-scatter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="report_files/figure-html/fig-scatter-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="480">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-scatter-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Scatter plot of Percent Urban Land use and Sum Pyrethroid Toxicity
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+<section id="sec-method" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Method</h1>
+<p>To find whether there is an association between the <code>PercentUrbanLandUse</code> and <code>SumPyrethroid_ToxicUnits</code> in California waterways, I fit a simple linear regression model where the predictor variable is <code>PercentUrbanLandUse</code>, denoted as <span class="math inline">\(X_i\)</span>, and the response variable is the <code>SumPyrethroid_ToxicUnits</code>, denoted as <span class="math inline">\(Y_i\)</span>.</p>
+<p>The simple linear regression model can be written as follows for all observations <span class="math inline">\(i = 1 \text{ to } n\)</span>: <span class="math display">\[
+Y_i = \beta_0+ \beta_1X_i + \varepsilon_i
+\]</span></p>
+<p><span class="math inline">\(\beta_0\)</span> is the intercept of the regression line. In the context of this paper, it represents the mean value of <code>SumPyrethroid_ToxicUnits</code> when <code>PercentUrbanLandUse</code> is 0.</p>
+<p><span class="math inline">\(\beta_1\)</span> is the slope of the regression line. <span class="math inline">\(\beta_1\)</span> represents the expected increase in Sum Pyrethroid toxicity for each unit increase in the percentage of urban land use.</p>
+<p>The sampling distribution of <span class="math inline">\(\frac{b_1 - \beta_1}{\widehat{se}(b_1)}\)</span> is <span class="math inline">\(t(n -2)\)</span>. I will use this fact to test whether there is an association between the percent of urban land use and Pyrethroid toxicity in California waterways using a hypothesis test with confidence intervals. However, in order to draw any conclusions from the hypothesis test we must first check if the assumptions for this method are met.</p>
+<section id="linear-model-assumptions" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="linear-model-assumptions"><span class="header-section-number">3.1</span> Linear model assumptions</h2>
+<p>The simple linear regression model assumes the following conditions:</p>
+<ol type="1">
+<li><p>The predictors and response variables accurately represent the quantities of interest and answer the research question</p></li>
+<li><p>The dataset is representative of the population of interest</p></li>
+<li><p>The mean function is correct</p></li>
+<li><p>All errors <span class="math inline">\(\varepsilon_i\)</span> are independent</p></li>
+<li><p>Errors are normally distributed and have finite variance</p></li>
+</ol>
+</section>
+<section id="sec-test-assump" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-test-assump"><span class="header-section-number">3.2</span> Testing the assumptions</h2>
+<ol type="1">
+<li><p>The predictor variable used in this model is the percentage of urban land use and the response variable is the Sum Pyrethroid toxicity units. The Sum Pyrethroid toxicity units cannot be used to characterize an entire stream’s pyrethroid toxicity, so this value might not be representative of the quantities of interest.</p></li>
+<li><p>The stations are distributed across California as shown in <a href="#fig-station-loc" class="quarto-xref">Figure&nbsp;1</a>, but they were selected through a targeted monitoring design rather than random sampling. Therefore, the results should be generalized primarily to SPoT-monitored watersheds and interpreted cautiously when discussing California waterways more broadly.</p></li>
+<li><p>The scatter plot comparing <code>PercentUrbanLandUse</code> and <code>SumPyrethroid_ToxicUnits</code> in <a href="#fig-scatter" class="quarto-xref">Figure&nbsp;2</a> and the residual plot in <a href="#fig-res-qq-1" class="quarto-xref">Figure&nbsp;3 (a)</a> do not show any evidence of the relationship between the variables as non-linear. Therefore, there is no reason to conclude that the fitting a linear model for this case would be incorrect.</p></li>
+<li><p>Knowing the sample information about one SPoT monitoring watershed could tell us information about surrounding watershed’s <code>SumPyrethroid_ToxicUnits</code> values due to the fact that the watersheds chosen when compiling this dataset were not randomly chosen, they were instead picked for a targeted monitoring program. Hence, the errors may not be independent since samples collected from the same region in California could have similar <code>SumPyrethroid_ToxicUnits</code> values.</p></li>
+<li><p>The residual plot below shows that there is unequal variance in the errors. There is also a very noticeable outlier in the data as well which can be seen in <a href="#fig-res-qq-2" class="quarto-xref">Figure&nbsp;3 (b)</a>. The effect of this outlier is further explained in <a href="#sec-results" class="quarto-xref">Section&nbsp;4</a>. Moreover, to check for normality of errors I have used a QQ-plot as seen in <a href="#fig-res-qq-2" class="quarto-xref">Figure&nbsp;3 (b)</a>. <a href="#fig-res-qq-2" class="quarto-xref">Figure&nbsp;3 (b)</a> shows that the error quantiles line up with the normal quantiles line with some deviation towards the right end. However, I will still assume that the errors are normal.</p></li>
+</ol>
+<div id="fig-res-qq" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-res-qq-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-res-qq" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-res-qq-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-subfloat-fig figure">
+<div aria-describedby="fig-res-qq-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="report_files/figure-html/fig-res-qq-1.png" class="img-fluid figure-img" data-ref-parent="fig-res-qq" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-res-qq-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(a) Residual plot
+</figcaption>
+</figure>
+</div>
+</div>
+<div class="cell-output-display quarto-layout-cell-subref quarto-layout-cell" data-ref-parent="fig-res-qq" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div id="fig-res-qq-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-subfloat-fig figure">
+<div aria-describedby="fig-res-qq-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="report_files/figure-html/fig-res-qq-2.png" class="img-fluid figure-img" data-ref-parent="fig-res-qq" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-res-qq-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+(b) QQ-plot of the residuals
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-res-qq-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Residual plot shows unequal variance and QQ-plot shows errors are mostly normal with a visible outlier
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-results" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Results</h1>
+<p>I used the <span class="math inline">\(\verb|lm()|\)</span> function in R to fit a simple regression model <span class="citation" data-cites="r_core_team">(<a href="#ref-r_core_team" role="doc-biblioref">R Core Team 2025</a>)</span>. The estimated slope parameter <span class="math inline">\(b_1\)</span> is 0.0635150. This means that the variable <code>SumPyrethroid_ToxicUnits</code> is expected to increase by 0.0635150 for each unit in increase of <code>PercentUrbanLandUse</code>. The estimated intercept parameter <span class="math inline">\(b_0\)</span> is 0.0008118. This means that when <code>PercentUrbanLandUse</code> is 0, the average <code>SumPyrethroid_ToxicUnits</code> is 0.0008118. The coefficient of determination, <span class="math inline">\(R^2\)</span> is 0.03223. This means that approximately 3.22% of the variability in <code>SumPyrethroid_ToxicUnits</code> is explained by the predictor <code>PercentUrbanLandUse</code>.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-model-fit" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-model-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="report_files/figure-html/fig-model-fit-1.png" class="img-fluid figure-img" width="480">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-model-fit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Percentage Urban Land Use vs.&nbsp;Sum Pyrethroid Toxic Units from 2013 samples with fitted linear regression line with outlier highlited
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<section id="sec-outlier" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="sec-outlier"><span class="header-section-number">4.1</span> Bouquet Canyon Creek Outlier</h2>
+<p>The pyrethroid dataset chosen for this paper contains all 100 SPoT monitoring stations that exist in California. One of the stations is the Bouquet Canyon Creek monitoring station, which is the highlighted outlier in the <a href="#fig-model-fit" class="quarto-xref">Figure&nbsp;4</a> with approximately 63.45 percent urban land use and sum pyrethroid toxic units measured at 118.23 in 2013. I have marked this as an outlier because 118.23 sum pyrethroid toxic units is unusually higher than the fitted value of 4.03 for a SPoT monitoring station with approximately 63.45 percent urban land use.</p>
+<p>When investigating further about this outlier, I found that the Bouquet canyon creek sample was collected at Bouquet junction located in Santa Clarita, where the Santa Clara river and the Bouquet canyon creek meet. It is perhaps important to note that the Santa Clara river runs through the middle of the city. Further, majority of the area surrounding the waterway at Bouquet junction was classified as developed with high or medium intensity in 2013 <span class="citation" data-cites="landcover2013">(<a href="#ref-landcover2013" role="doc-biblioref">California Department of Fish and Wildlife 2026</a>)</span>. According to <span class="citation" data-cites="luo2017bifenthrin">Luo (<a href="#ref-luo2017bifenthrin" role="doc-biblioref">2017</a>)</span>, residential and professional use of bifenthrin, a pyrethroid, is a general source of contamination in developed areas such as Santa Clarita. Moreover, <span class="citation" data-cites="luo2017bifenthrin">Luo (<a href="#ref-luo2017bifenthrin" role="doc-biblioref">2017</a>)</span> reports Bouquet Canyon Creek measure to have a high concentration of bifenthrin in 2011. However, the technical report only uses Bouquet canyon creek as a worst case example of pyrethroid toxicity and does not conclude that urban use of bifenthrin is the reason why the sum pyrethroid toxic units is unusually high at this site. It is possible that Santa Clarita being a developed high/medium intensity area coupled with intense residential/commercial use of bifenthrin or other pyrethroids is the reason for the outstanding <code>SumPyrethroid_ToxicUnits</code> measurement at Bouquet Junction. However, at the time of writing, I could not find any specific credible source or technical report that provides evidence for this speculation. Moreover, the sum pyrethroid toxic units at Bouquet Canyon Creek has been unusually high for many years, so it is reasonable to believe that this is not a false measurement. Hence, I have chose to not remove this outlier from the dataset.</p>
+<p>Since the value of 118.23 sum pyrethroid toxic units is unusually higher than the rest of the values in this variable, this would affect the linear regression line by shifting the slope upwards.</p>
+</section>
+<section id="sec-hyp-test" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-hyp-test"><span class="header-section-number">4.2</span> Hypothesis Test</h2>
+<p>To test whether there is an association between the <code>PercentUrbanLandUse</code> and <code>SumPyrethroid_ToxicUnits</code>, I use a two-sided hypothesis test with the null and alternative hypothesis as follows:</p>
+<p><span class="math display">\[
+H_0: \beta_1 = 0, H_a: \beta_1 \neq 0
+\]</span></p>
+<p>In order to draw any meaningful conclusions from this hypothesis test, it is necessary that the requirements for this test are met: the errors must be independent and normal <span class="citation" data-cites="kutner2005applied">(<a href="#ref-kutner2005applied" role="doc-biblioref">Kutner et al. 2005</a>)</span>. As noted in <a href="#sec-test-assump" class="quarto-xref">Section&nbsp;3.2</a> that the errors are normal, however, they may not be independent. This puts a limitation on this experiment because violating the assumptions means that the hypothesis test is less reliable <span class="citation" data-cites="kutner2005applied">(<a href="#ref-kutner2005applied" role="doc-biblioref">Kutner et al. 2005</a>)</span>. I will conduct the hypothesis test bearing this mind.</p>
+<p>If we fail to reject <span class="math inline">\(H_0\)</span>, then we did not find evidence that there is a linear association between the predictor and response variables. On the other hand, if we reject <span class="math inline">\(H_0\)</span> in favor of <span class="math inline">\(H_a\)</span>, then we say that found evidence that there is a linear association between <span class="citation" data-cites="kutner2005applied">(<a href="#ref-kutner2005applied" role="doc-biblioref">Kutner et al. 2005</a>)</span>.</p>
+<p>Under the null hypothesis, the distribution of <span class="math inline">\(\frac{b_1 - \beta_1}{\hat{se}(b_1)}\)</span> is <span class="math inline">\(t(n-2)\)</span>. Using this distribution, I will build a 95% confidence interval for <span class="math inline">\(\beta_1\)</span> with significance level <span class="math inline">\(\alpha\)</span> = 0.05 to control risk of a Type I error. If this interval contains 0, then we fail to reject <span class="math inline">\(H_0\)</span>. If this interval does not contain 0, then we reject <span class="math inline">\(H_0\)</span> in favor of <span class="math inline">\(H_a\)</span>. The 95% confidence interval for <span class="math inline">\(\beta_1\)</span> is <span class="math inline">\(b_1 \pm t_{1-\frac{\alpha}{2};\text{ } n-2}\cdot\hat{se}(b_1)\)</span>.</p>
+<p>The estimate for <span class="math inline">\(b_1\)</span> is 0.0635150, standard error of <span class="math inline">\(b_1\)</span> is 0.0351555, and we have 100 observations in the dataset, so the interval can be constructed with the values as follows: <span class="math inline">\(0.0635150 \pm t_{0.975;\text{ } 98}\cdot0.0351555\)</span>. Once simplified the confidence interval approximately becomes <span class="math inline">\(-0.0062 \leq \beta_1 \leq 0.1333\)</span>. Since this interval contains 0, we fail to reject <span class="math inline">\(H_0\)</span>. If the conditions of the test are met, then we can say that we did not find evidence that there is a linear association between the predictor and response variables.</p>
+</section>
+</section>
+<section id="sec-discussion" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Discussion</h1>
+<p>After learning that urban contamination can pollute waterways with pyrethroids that can harm aquatic life, I wanted to learn whether there is an association between how toxic a waterway is in terms of pyrethroids and how much of the surrounding land is urban. In order to answer this question, I used the pyrethroid dataset was complied for California’s 2019 water quality status report that contained two variables: percentage of land surrounding a SPoT monitoring station that is urban and the measured sum pyrethroid toxic units at the location. The fitted linear regression model with <code>PercentUrbanLandUse</code> as the predictor and <code>SumPyrethroid_ToxicUnits</code> as the response variable had an estimated slope <span class="math inline">\(b_1\)</span> of 0.063515. The estimated intercept parameter <span class="math inline">\(b_0\)</span> is 0.000811. Moreover, the coefficient of determination <span class="math inline">\(R^2\)</span> is 0.03223, which indicates that 3.22% of the variability in <code>SumPyrethroid_ToxicUnit</code> is explained by the predictor <code>PercentUrbanLandUse</code>. The conducted hypothesis produced the interval <span class="math inline">\(-0.0062 \leq \beta_1 \leq 0.1333\)</span> that includes 0. Therefore, we did not find evidence to say that there is a linear association between <code>SumPyrethroid_ToxicUnit</code> and <code>PercentUrbanLandUse</code>.</p>
+<p>There are many limitations of the fitting regression model and its results in regards to the research question. First, values the response variable <code>SumPyrethroid_ToxicUnits</code> cannot be used to characterize how polluted a waterway is. This puts a limitation on the results when trying to answer the research question because the response variable is not directly representative of how the quantity of interest. Secondly, the sites for the SPoT monitoring stations were chosen for targeted monitoring of certain waterways rather than a random sampling of all possible locations in California, so the results of this paper can only be addressed to where SPoT monitroing waterways are rather than all waterways in California. Due to these limitation and hypothesis results, the analysis did not provide evidence to determine whether there is association between urban land use and pyrethroid toxicity in California waterways. In order to improve this study, a better variable that represents waterway pyrethroid toxicity more directly should be used. In addition, the results would be more applicable if the measurements of pyrethroid toxicity are taken from randomly chosen California waterways.</p>
+</section>
+<section id="references" class="level1" data-number="6">
+
+
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">6 References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-landcover2013" class="csl-entry" role="listitem">
+California Department of Fish and Wildlife. 2026. <span>“NLCD 2013 Land Cover California Subset.”</span> <a href="https://data-cdfw.opendata.arcgis.com/maps/CDFW::nlcd-2013-land-cover-california-subset/explore" class="uri">https://data-cdfw.opendata.arcgis.com/maps/CDFW::nlcd-2013-land-cover-california-subset/explore</a>; California Open Data.
+</div>
+<div id="ref-waterboard2019pyrethroid" class="csl-entry" role="listitem">
+California State Water Resources Control Board. 2019. <span>“Fig. 4-5. Sum Pyrethroid Toxic Units.”</span> California Open Data. <a href="https://data.ca.gov/dataset/2019-california-water-quality-status-report/resource/4f9dcf98-5fb4-477b-8780-4411c083fee8">https://data.ca.gov/dataset/2019-california-water-quality-status-report/resource/4f9dcf98-5fb4-477b-8780-4411c083fee8</a>.
+</div>
+<div id="ref-HolynskaIwan2020" class="csl-entry" role="listitem">
+Hołyńska-Iwan, Iga, and Karolina Szewczyk-Golec. 2020. <span>“Pyrethroids: How They Affect Human and Animal Health?”</span> <em>Medicina</em> 56 (11): 582. <a href="https://doi.org/10.3390/medicina56110582">https://doi.org/10.3390/medicina56110582</a>.
+</div>
+<div id="ref-kutner2005applied" class="csl-entry" role="listitem">
+Kutner, Michael H., Christopher J. Nachtsheim, John Neter, and William Li. 2005. <em>Applied Linear Statistical Models</em>. 5th ed. Boston, MA: McGraw-Hill/Irwin.
+</div>
+<div id="ref-laskowski2002physical" class="csl-entry" role="listitem">
+Laskowski, Dennis A. 2002. <span>“Physical and Chemical Properties of Pyrethroids.”</span> In <em>Reviews of Environmental Contamination and Toxicology</em>, 174:49–170. Springer. <a href="https://doi.org/10.1007/978-1-4757-4260-2_3">https://doi.org/10.1007/978-1-4757-4260-2_3</a>.
+</div>
+<div id="ref-luo2017bifenthrin" class="csl-entry" role="listitem">
+Luo, Yuzhou. 2017. <span>“Modeling Bifenthrin Outdoor Uses in Residential Areas of California.”</span> Technical Report. Sacramento, California: California Department of Pesticide Regulation.
+</div>
+<div id="ref-mrlc_nlcd_legend" class="csl-entry" role="listitem">
+Multi-Resolution Land Characteristics Consortium. 2026. <span>“National Land Cover Database Class Legend and Description.”</span> 2026. <a href="https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description">https://www.mrlc.gov/data/legends/national-land-cover-database-class-legend-and-description</a>.
+</div>
+<div id="ref-phillips2020spot" class="csl-entry" role="listitem">
+Phillips, Bryn M., Katie Siegler, Jennifer P. Voorhees, Laura McCalla, Sylvia Zamudio, Katie Faulkenberry, Ali Dunn, Tessa Fojut, and Brian Ogg. 2020. <span>“Spatial and Temporal Trends in Chemical Contamination and Toxicity Relative to Land Use in California Watersheds: Stream Pollution Trends (SPoT) Monitoring Program.”</span> Fifth Report. Sacramento, CA: California State Water Resources Control Board.<a href="
+    https://www.waterboards.ca.gov/water_issues/programs/swamp/spot/docs/spot_10_year_report.pdf
+  ">https://www.waterboards.ca.gov/water_issues/programs/swamp/spot/docs/spot_10_year_report.pdf </a>.
+</div>
+<div id="ref-r_core_team" class="csl-entry" role="listitem">
+R Core Team. 2025. <em>R: A Language and Environment for Statistical Computing</em>. Vienna, Austria: R Foundation for Statistical Computing. <a href="https://www.R-project.org/">https://www.R-project.org/</a>.
+</div>
+<div id="ref-RANATUNGA2023100388" class="csl-entry" role="listitem">
+Ranatunga, Madara, Claudette Kellar, and Vincent Pettigrove. 2023. <span>“Toxicological Impacts of Synthetic Pyrethroids on Non-Target Aquatic Organisms: A Review.”</span> <em>Environmental Advances</em> 12: 100388. https://doi.org/<a href="https://doi.org/10.1016/j.envadv.2023.100388">https://doi.org/10.1016/j.envadv.2023.100388</a>.
+</div>
+</div></section><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>Link to the project repository: <a href="https://github.com/pandu-0/waterways-toxicity" class="uri">https://github.com/pandu-0/waterways-toxicity</a><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
