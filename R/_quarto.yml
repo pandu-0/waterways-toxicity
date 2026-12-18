@@ -1,0 +1,10 @@
+project:
+  type: website
+
+website:
+  title: "Waterways Toxicity"
+
+format:
+  html:
+    toc: true
+    theme: cosmo

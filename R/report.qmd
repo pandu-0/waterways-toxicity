@@ -5,7 +5,10 @@ date: October 12 2026
 date-format: long
 abstract: "This study examines whether the percentage of urban land surrounding California SPoT monitoring stations is associated with pyrethroid toxicity. Using data from 100 stations sampled in 2013, I fit a simple linear regression model with PercentUrbanLandUse as the explanatory variable and SumPyrethroid_ToxicUnits as the response variable. A 95% confidence interval for the slope included zero, providing no evidence of a linear association. Moreover, targeted waterway monitoring, unequal variance, and an unusually large Bouquet Canyon Creek observation limit the strength and generalizability of these findings."
 
-format: pdf 
+format:
+  html:
+    toc: true
+  pdf: default
 number-sections: true
 bibliography: references.bib
 execute:
